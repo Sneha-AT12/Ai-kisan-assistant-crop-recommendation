@@ -110,7 +110,7 @@ The home page is the central hub. The sidebar gives quick access to Live Weather
 For Pune, the module showed <b>25.8°C</b>, overcast clouds, wind speed <b>1.4 km/h</b>, humidity <b>72%</b>, rainfall <b>0 mm</b> and pressure <b>1007 hPa</b>.
 </p>
 <p align="center">
-  <img src="images/4_live_weather.png" width="850" alt="Live weather module">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20001551.png?raw=true" width="850" alt="Live weather module">
 </p>
 <p align="center"><i>Live weather for any city in India.</i></p>
 
