@@ -171,7 +171,7 @@ Where it does not have exact data (the cotton MSP), it says so and points to off
 </p>
 
 <p align="center">
-  <img src="images/8_chatbot_greeting.png" width="850" alt="Chatbot greeting in Marathi">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20002046.png?raw=true" width="850" alt="Chatbot greeting in Marathi">
 </p>
 <p align="center"><i>Chatbot greeting.</i></p>
 
