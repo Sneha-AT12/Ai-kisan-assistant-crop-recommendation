@@ -181,7 +181,7 @@ Where it does not have exact data (the cotton MSP), it says so and points to off
 <p align="center"><i>Marathi answer about water needs for sugarcane.</i></p>
 
 <p align="center">
-  <img src="images/10_chatbot_msp_english.png" width="850" alt="Chatbot answer in English about MSP">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20004358.png?raw=true" width="850" alt="Chatbot answer in English about MSP">
 </p>
 <p align="center"><i>English answer about the cotton MSP, with safe guidance when exact data is missing.</i></p>
 
