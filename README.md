@@ -21,7 +21,6 @@
   <li><a href="#problem">Problem Statement</a><br></li>
   <li><a href="#features">Features</a><br></li>
   <li><a href="#tools">Tools I Used</a><br></li>
-  <li><a href="#design">System Design</a><br></li>
   <li><a href="#results">Results and Discussion</a><br></li>
   <li><a href="#limits">Limitations</a><br></li>
   <li><a href="#future">Future Scope</a><br></li>
@@ -90,33 +89,6 @@ This project combines live weather APIs, a crop advisor and a multi-language cha
     <tr><td><b>🔀 Git &amp; GitHub</b></td><td>Version control and sharing the project</td></tr>
   </tbody>
 </table>
-
-<br>
-
-<h1 id="design">🧱 System Design</h1>
-
-<h2>1️⃣ System Architecture</h2>
-
-<p>
-The system has three layers: the <b>farmer's input</b> through the user interface, <b>processing</b> with external data (weather, crop and price data),
-and <b>output</b> on an interactive dashboard with crop recommendation, cost forecasting and the chatbot.
-</p>
-
-<p align="center">
-  <img src="images/1_system_architecture.png" width="750" alt="System architecture of AI Kisan Assistant">
-</p>
-<p align="center"><i>System architecture of AI Kisan Assistant.</i></p>
-
-<h2>2️⃣ Database Schema</h2>
-
-<p>
-The schema stores <b>Farmer</b> profiles, <b>Weather_Data</b>, <b>Crop_Info</b>, <b>Cost_Forecasting</b>, <b>Chat_History</b> and <b>Recommendation Result</b>.
-</p>
-
-<p align="center">
-  <img src="images/2_database_schema.png" width="750" alt="Database schema design">
-</p>
-<p align="center"><i>Database schema design.</i></p>
 
 <br>
 
@@ -266,37 +238,3 @@ pip install streamlit pandas numpy plotly requests
 ```bash
 streamlit run app.py
 ```
-
-<h3>📁 Project Structure</h3>
-
-```text
-📦 ai-kisan-assistant-crop-recommendation
- ┣ 📂 images/                  # Report figures used in this README
- ┣ 📄 app.py                   # Streamlit application
- ┣ 📄 requirements.txt
- ┣ 📄 Seminar_Report.pdf       # Full seminar report
- ┗ 📄 README.md
-```
-
-<br>
-
-<h1 id="acknowledgements">🙏 Acknowledgements</h1>
-
-<p>
-This project was developed as a seminar project at the Department of AI &amp; DS, Marathwada Mitra Mandal's College of Engineering, Pune (Savitribai Phule Pune University),
-under the guidance of <b>Mrs. Abhilasha Shinde</b>.
-Thanks to the Streamlit, Firebase, OpenWeatherMap and Plotly communities.
-</p>
-
-<br>
-
-<h1 id="conclusion">✅ Conclusion</h1>
-
-<p>
-AI Kisan Assistant brings weather, crop advice, cost forecasting and a local-language chatbot into one easy dashboard.
-It supports data-driven farming, and it can grow with features such as voice queries, pest forecasting and a mobile app.
-</p>
-
-<hr>
-
-<p align="center">⭐ If you found this project useful, please consider giving it a star!</p>
