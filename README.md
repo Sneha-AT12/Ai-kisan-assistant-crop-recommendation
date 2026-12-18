@@ -158,7 +158,7 @@ Example: <b>Wheat</b> on <b>10.37 hectares</b> in Pune, Maharashtra.
 A Plotly bar chart compares <b>investment</b> (red) with <b>expected revenue</b> (green), so a farmer can see the financial picture at a glance.
 </p>
 <p align="center">
-  <img src="images/7_cost_vs_revenue_chart.png" width="850" alt="Cost vs revenue projection chart">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20001915.png?raw=true" width="850" alt="Cost vs revenue projection chart">
 </p>
 <p align="center"><i>Cost vs revenue projection.</i></p>
 
