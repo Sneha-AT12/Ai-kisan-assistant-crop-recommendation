@@ -121,7 +121,7 @@ For Pune, the module showed <b>25.8°C</b>, overcast clouds, wind speed <b>1.4 k
 For <b>Maharashtra, Pune</b>, the system suggested <b>Cotton</b> (April–November), <b>Soybean</b> (June–October), <b>Pulses</b> (October–March) and <b>Sugarcane</b> (year-round), with the live weather shown beside the result.
 </p>
 <p align="center">
-  <img src="images/5_crop_recommendation.png" width="850" alt="Crop recommendation interface">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20001640.png?raw=true" width="850" alt="Crop recommendation interface">
 </p>
 <p align="center"><i>State-wise crop suggestions with sowing seasons.</i></p>
 
