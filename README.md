@@ -147,7 +147,7 @@ Example: <b>Wheat</b> on <b>10.37 hectares</b> in Pune, Maharashtra.
 </table>
 
 <p align="center">
-  <img src="images/6_cost_forecasting.png" width="850" alt="Cost forecasting dashboard">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20001853.png?raw=true" width="850" alt="Cost forecasting dashboard">
 </p>
 <p align="center"><i>Cost forecasting for wheat.</i></p>
 
