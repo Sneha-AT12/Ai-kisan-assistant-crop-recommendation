@@ -176,7 +176,7 @@ Where it does not have exact data (the cotton MSP), it says so and points to off
 <p align="center"><i>Chatbot greeting.</i></p>
 
 <p align="center">
-  <img src="images/9_chatbot_marathi_water.png" width="850" alt="Chatbot answer in Marathi about water needs">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20002252.png?raw=true" width="850" alt="Chatbot answer in Marathi about water needs">
 </p>
 <p align="center"><i>Marathi answer about water needs for sugarcane.</i></p>
 
