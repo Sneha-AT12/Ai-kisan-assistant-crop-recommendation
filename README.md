@@ -99,7 +99,7 @@ This project combines live weather APIs, a crop advisor and a multi-language cha
 The home page is the central hub. The sidebar gives quick access to Live Weather, Crop Recommendation, Cost Forecasting, Smart Chatbot and Government Data.
 </p>
 <p align="center">
-  <img src="images/3_home_dashboard.png" width="850" alt="Home dashboard">
+  <img src="https://github.com/Sneha-AT12/Ai-kisan-assistant-crop-recommendation/blob/main/Images/Screenshot%202025-10-30%20001454.png?raw=true" width="850" alt="Home dashboard">
 </p>
 <p align="center"><i>Home dashboard with navigation and feature cards.</i></p>
 
